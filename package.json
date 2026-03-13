@@ -1,0 +1,19 @@
+{
+  "name": "usta-marketplace-mvp",
+  "version": "1.0.0",
+  "description": "Ustalar marketplace MVP",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.1",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
